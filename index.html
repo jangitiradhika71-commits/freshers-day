@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Freshers Party Invitation</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #12002f, #400078, #090020);
+    padding: 20px;
+}
+
+.invitation {
+    max-width: 600px;
+    width: 100%;
+    padding: 45px 25px;
+    text-align: center;
+    color: white;
+    border: 2px solid #ffcc00;
+    border-radius: 25px;
+    background: rgba(255,255,255,0.08);
+    box-shadow: 0 0 30px #b000ff;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { box-shadow: 0 0 15px #b000ff; }
+    to { box-shadow: 0 0 35px #ff00cc; }
+}
+
+.top {
+    color: #ffcc00;
+    font-size: 20px;
+    letter-spacing: 5px;
+}
+
+h1 {
+    font-size: 48px;
+    margin: 20px 0;
+    color: #ffcc00;
+    text-shadow: 0 0 20px #ff00cc;
+}
+
+h2 {
+    color: #ff66cc;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin: 15px 0;
+}
+
+.details {
+    margin: 30px 0;
+    padding: 20px;
+    border-top: 1px solid #ffcc00;
+    border-bottom: 1px solid #ffcc00;
+}
+
+.details p {
+    font-size: 20px;
+    color: #fff;
+}
+
+.highlight {
+    color: #ffcc00;
+    font-weight: bold;
+}
+
+.footer {
+    margin-top: 25px;
+    color: #ff99dd;
+    font-size: 20px;
+}
+
+.emoji {
+    font-size: 35px;
+    margin: 15px;
+}
+
+button {
+    background: linear-gradient(45deg, #ff00cc, #ff9900);
+    border: none;
+    padding: 14px 30px;
+    border-radius: 30px;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+button:hover {
+    transform: scale(1.08);
+}
+</style>
+</head>
+
+<body>
+
+<div class="invitation">
+
+    <div class="top">✨ YOU ARE INVITED ✨</div>
+
+    <div class="emoji">🎉 🎶 🥳</div>
+
+    <h1>FRESHERS<br>PARTY 2026</h1>
+
+    <h2>A New Beginning, A New Journey!</h2>
+
+    <p>
+        Dear Freshers,<br>
+        Get ready for an unforgettable celebration
+        filled with music, dance, fun, games and happiness!
+    </p>
+
+    <p>
+        Let's welcome our new friends and
+        create beautiful memories together.
+    </p>
+
+    <div class="details">
+        <p>📅 <span class="highlight">DATE:</span> 3rd</p>
+        <p>⏰ <span class="highlight">TIME:</span> 10:00 AM</p>
+        <p>📍 <span class="highlight">VENUE:</span> Kadapa</p>
+    </div>
+
+    <h2>🎧 Dress Up & Show Up! 💃</h2>
+
+    <p>Let's make this day unforgettable!</p>
+
+    <div class="footer">
+        With Love ❤️<br>
+        The Organizing Committee
+    </div>
+
+    <div class="emoji">🎊 🎈 🎊</div>
+
+    <button onclick="alert('See you at the Freshers Party! 🎉')">
+        LET'S CELEBRATE!
+    </button>
+
+</div>
+
+</body>
+</html>
